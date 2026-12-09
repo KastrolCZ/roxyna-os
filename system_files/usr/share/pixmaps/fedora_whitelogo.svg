@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- WORKING / INTERIM mark hand-drawn from concept v0.1. Not a final vector master. -->
+  <defs>
+    
+  </defs>
+  <path fill="#F5F7FA" fill-rule="evenodd" d="M70 452V170Q70 60 180 60H336Q448 60 448 172Q448 262 372 290L452 452H384L296 312Q290 308 270 312Q176 340 130 452ZM126 176Q126 116 186 116H330Q392 116 392 176Q392 236 330 236H186Q126 236 126 176Z"/>
+  <path fill="#F5F7FA" d="M259 128L270 162L304 174L270 186L259 220L248 186L214 174L248 162Z"/>
+</svg>
