@@ -1,0 +1,11 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel",
+    "KPlugin": {
+        "Authors": [{"Name": "Roxyna"}],
+        "Id": "org.roxyna.desktop",
+        "Name": "Roxyna",
+        "Description": "Roxyna OS desktop (working look)",
+        "License": "Proprietary",
+        "Version": "0.1"
+    }
+}
